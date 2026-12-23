@@ -1,387 +1,6 @@
 {
     "weekly_aspects": [
         {
-            "date": "2026-12-22",
-            "aspects": [
-                {
-                    "body1": "jupiter",
-                    "body2": "mercury",
-                    "aspect_name": "trine",
-                    "family": "3rd-harmonic",
-                    "vibe": "harmony",
-                    "ideal_angle_deg": 120.0,
-                    "angle_measured_deg": 117.202,
-                    "orb_deg": 2.798,
-                    "phase": "applying",
-                    "out_of_sign": false,
-                    "positions": {
-                        "jupiter": {
-                            "lon_deg": 146.51,
-                            "sign": "Leo",
-                            "speed_deg_per_day": -0.032
-                        },
-                        "mercury": {
-                            "lon_deg": 263.72,
-                            "sign": "Sagittarius",
-                            "speed_deg_per_day": 1.562
-                        }
-                    },
-                    "importance_score": 0.547
-                },
-                {
-                    "body1": "jupiter",
-                    "body2": "moon",
-                    "aspect_name": "square",
-                    "family": "4th-harmonic",
-                    "vibe": "tension",
-                    "ideal_angle_deg": 90.0,
-                    "angle_measured_deg": 86.4,
-                    "orb_deg": 3.6,
-                    "phase": "separating",
-                    "out_of_sign": true,
-                    "positions": {
-                        "jupiter": {
-                            "lon_deg": 146.51,
-                            "sign": "Leo",
-                            "speed_deg_per_day": -0.032
-                        },
-                        "moon": {
-                            "lon_deg": 60.11,
-                            "sign": "Gemini",
-                            "speed_deg_per_day": 16.629
-                        }
-                    },
-                    "importance_score": 0.46
-                },
-                {
-                    "body1": "jupiter",
-                    "body2": "sun",
-                    "aspect_name": "trine",
-                    "family": "3rd-harmonic",
-                    "vibe": "harmony",
-                    "ideal_angle_deg": 120.0,
-                    "angle_measured_deg": 123.241,
-                    "orb_deg": 3.241,
-                    "phase": "separating",
-                    "out_of_sign": false,
-                    "positions": {
-                        "jupiter": {
-                            "lon_deg": 146.51,
-                            "sign": "Leo",
-                            "speed_deg_per_day": -0.032
-                        },
-                        "sun": {
-                            "lon_deg": 269.75,
-                            "sign": "Sagittarius",
-                            "speed_deg_per_day": 1.018
-                        }
-                    },
-                    "importance_score": 0.529
-                },
-                {
-                    "body1": "jupiter",
-                    "body2": "uranus",
-                    "aspect_name": "square",
-                    "family": "4th-harmonic",
-                    "vibe": "tension",
-                    "ideal_angle_deg": 90.0,
-                    "angle_measured_deg": 84.259,
-                    "orb_deg": 5.741,
-                    "phase": "applying",
-                    "out_of_sign": true,
-                    "positions": {
-                        "jupiter": {
-                            "lon_deg": 146.51,
-                            "sign": "Leo",
-                            "speed_deg_per_day": -0.032
-                        },
-                        "uranus": {
-                            "lon_deg": 62.26,
-                            "sign": "Gemini",
-                            "speed_deg_per_day": -0.036
-                        }
-                    },
-                    "importance_score": 0.043
-                },
-                {
-                    "body1": "mars",
-                    "body2": "saturn",
-                    "aspect_name": "quincunx",
-                    "family": "12th-harmonic",
-                    "vibe": "neutral",
-                    "ideal_angle_deg": 150.0,
-                    "angle_measured_deg": 150.167,
-                    "orb_deg": 0.167,
-                    "phase": "separating",
-                    "out_of_sign": true,
-                    "positions": {
-                        "mars": {
-                            "lon_deg": 157.83,
-                            "sign": "Virgo",
-                            "speed_deg_per_day": 0.204
-                        },
-                        "saturn": {
-                            "lon_deg": 7.66,
-                            "sign": "Aries",
-                            "speed_deg_per_day": 0.021
-                        }
-                    },
-                    "importance_score": 0.992
-                },
-                {
-                    "body1": "mars",
-                    "body2": "uranus",
-                    "aspect_name": "square",
-                    "family": "4th-harmonic",
-                    "vibe": "tension",
-                    "ideal_angle_deg": 90.0,
-                    "angle_measured_deg": 95.574,
-                    "orb_deg": 5.574,
-                    "phase": "separating",
-                    "out_of_sign": false,
-                    "positions": {
-                        "mars": {
-                            "lon_deg": 157.83,
-                            "sign": "Virgo",
-                            "speed_deg_per_day": 0.204
-                        },
-                        "uranus": {
-                            "lon_deg": 62.26,
-                            "sign": "Gemini",
-                            "speed_deg_per_day": -0.036
-                        }
-                    },
-                    "importance_score": 0.071
-                },
-                {
-                    "body1": "mercury",
-                    "body2": "sun",
-                    "aspect_name": "conjunction",
-                    "family": "1st-harmonic",
-                    "vibe": "neutral",
-                    "ideal_angle_deg": 0.0,
-                    "angle_measured_deg": 6.038,
-                    "orb_deg": 6.038,
-                    "phase": "applying",
-                    "out_of_sign": false,
-                    "positions": {
-                        "mercury": {
-                            "lon_deg": 263.72,
-                            "sign": "Sagittarius",
-                            "speed_deg_per_day": 1.562
-                        },
-                        "sun": {
-                            "lon_deg": 269.75,
-                            "sign": "Sagittarius",
-                            "speed_deg_per_day": 1.018
-                        }
-                    },
-                    "importance_score": 0.276
-                },
-                {
-                    "body1": "moon",
-                    "body2": "neptune",
-                    "aspect_name": "sextile",
-                    "family": "6th-harmonic",
-                    "vibe": "harmony",
-                    "ideal_angle_deg": 60.0,
-                    "angle_measured_deg": 58.857,
-                    "orb_deg": 1.143,
-                    "phase": "separating",
-                    "out_of_sign": false,
-                    "positions": {
-                        "moon": {
-                            "lon_deg": 60.11,
-                            "sign": "Gemini",
-                            "speed_deg_per_day": 16.629
-                        },
-                        "neptune": {
-                            "lon_deg": 1.26,
-                            "sign": "Aries",
-                            "speed_deg_per_day": 0.006
-                        }
-                    },
-                    "importance_score": 0.786
-                },
-                {
-                    "body1": "moon",
-                    "body2": "sun",
-                    "aspect_name": "quincunx",
-                    "family": "12th-harmonic",
-                    "vibe": "neutral",
-                    "ideal_angle_deg": 150.0,
-                    "angle_measured_deg": 150.36,
-                    "orb_deg": 0.36,
-                    "phase": "separating",
-                    "out_of_sign": true,
-                    "positions": {
-                        "moon": {
-                            "lon_deg": 60.11,
-                            "sign": "Gemini",
-                            "speed_deg_per_day": 16.629
-                        },
-                        "sun": {
-                            "lon_deg": 269.75,
-                            "sign": "Sagittarius",
-                            "speed_deg_per_day": 1.018
-                        }
-                    },
-                    "importance_score": 1.0
-                },
-                {
-                    "body1": "moon",
-                    "body2": "uranus",
-                    "aspect_name": "conjunction",
-                    "family": "1st-harmonic",
-                    "vibe": "neutral",
-                    "ideal_angle_deg": 0.0,
-                    "angle_measured_deg": 2.141,
-                    "orb_deg": 2.141,
-                    "phase": "separating",
-                    "out_of_sign": false,
-                    "positions": {
-                        "moon": {
-                            "lon_deg": 60.11,
-                            "sign": "Gemini",
-                            "speed_deg_per_day": 16.629
-                        },
-                        "uranus": {
-                            "lon_deg": 62.26,
-                            "sign": "Gemini",
-                            "speed_deg_per_day": -0.036
-                        }
-                    },
-                    "importance_score": 0.806
-                },
-                {
-                    "body1": "neptune",
-                    "body2": "saturn",
-                    "aspect_name": "conjunction",
-                    "family": "1st-harmonic",
-                    "vibe": "neutral",
-                    "ideal_angle_deg": 0.0,
-                    "angle_measured_deg": 6.405,
-                    "orb_deg": 6.405,
-                    "phase": "separating",
-                    "out_of_sign": false,
-                    "positions": {
-                        "neptune": {
-                            "lon_deg": 1.26,
-                            "sign": "Aries",
-                            "speed_deg_per_day": 0.006
-                        },
-                        "saturn": {
-                            "lon_deg": 7.66,
-                            "sign": "Aries",
-                            "speed_deg_per_day": 0.021
-                        }
-                    },
-                    "importance_score": 0.199
-                },
-                {
-                    "body1": "neptune",
-                    "body2": "sun",
-                    "aspect_name": "square",
-                    "family": "4th-harmonic",
-                    "vibe": "tension",
-                    "ideal_angle_deg": 90.0,
-                    "angle_measured_deg": 91.502,
-                    "orb_deg": 1.502,
-                    "phase": "applying",
-                    "out_of_sign": true,
-                    "positions": {
-                        "neptune": {
-                            "lon_deg": 1.26,
-                            "sign": "Aries",
-                            "speed_deg_per_day": 0.006
-                        },
-                        "sun": {
-                            "lon_deg": 269.75,
-                            "sign": "Sagittarius",
-                            "speed_deg_per_day": 1.018
-                        }
-                    },
-                    "importance_score": 0.825
-                },
-                {
-                    "body1": "neptune",
-                    "body2": "uranus",
-                    "aspect_name": "sextile",
-                    "family": "6th-harmonic",
-                    "vibe": "harmony",
-                    "ideal_angle_deg": 60.0,
-                    "angle_measured_deg": 60.998,
-                    "orb_deg": 0.998,
-                    "phase": "applying",
-                    "out_of_sign": false,
-                    "positions": {
-                        "neptune": {
-                            "lon_deg": 1.26,
-                            "sign": "Aries",
-                            "speed_deg_per_day": 0.006
-                        },
-                        "uranus": {
-                            "lon_deg": 62.26,
-                            "sign": "Gemini",
-                            "speed_deg_per_day": -0.036
-                        }
-                    },
-                    "importance_score": 0.713
-                },
-                {
-                    "body1": "sun",
-                    "body2": "uranus",
-                    "aspect_name": "quincunx",
-                    "family": "12th-harmonic",
-                    "vibe": "neutral",
-                    "ideal_angle_deg": 150.0,
-                    "angle_measured_deg": 152.501,
-                    "orb_deg": 2.501,
-                    "phase": "applying",
-                    "out_of_sign": true,
-                    "positions": {
-                        "sun": {
-                            "lon_deg": 269.75,
-                            "sign": "Sagittarius",
-                            "speed_deg_per_day": 1.018
-                        },
-                        "uranus": {
-                            "lon_deg": 62.26,
-                            "sign": "Gemini",
-                            "speed_deg_per_day": -0.036
-                        }
-                    },
-                    "importance_score": 0.183
-                },
-                {
-                    "body1": "sun",
-                    "body2": "venus",
-                    "aspect_name": "semi-square",
-                    "family": "8th-harmonic",
-                    "vibe": "tension",
-                    "ideal_angle_deg": 45.0,
-                    "angle_measured_deg": 46.214,
-                    "orb_deg": 1.214,
-                    "phase": "separating",
-                    "out_of_sign": true,
-                    "positions": {
-                        "sun": {
-                            "lon_deg": 269.75,
-                            "sign": "Sagittarius",
-                            "speed_deg_per_day": 1.018
-                        },
-                        "venus": {
-                            "lon_deg": 223.54,
-                            "sign": "Scorpio",
-                            "speed_deg_per_day": 0.9
-                        }
-                    },
-                    "importance_score": 0.442
-                }
-            ],
-            "patterns": []
-        },
-        {
             "date": "2026-12-23",
             "aspects": [
                 {
@@ -3177,6 +2796,412 @@
                         }
                     },
                     "importance_score": 0.175
+                }
+            ],
+            "patterns": []
+        },
+        {
+            "date": "2026-12-29",
+            "aspects": [
+                {
+                    "body1": "jupiter",
+                    "body2": "uranus",
+                    "aspect_name": "square",
+                    "family": "4th-harmonic",
+                    "vibe": "tension",
+                    "ideal_angle_deg": 90.0,
+                    "angle_measured_deg": 84.215,
+                    "orb_deg": 5.785,
+                    "phase": "separating",
+                    "out_of_sign": true,
+                    "positions": {
+                        "jupiter": {
+                            "lon_deg": 146.23,
+                            "sign": "Leo",
+                            "speed_deg_per_day": -0.054
+                        },
+                        "uranus": {
+                            "lon_deg": 62.02,
+                            "sign": "Gemini",
+                            "speed_deg_per_day": -0.032
+                        }
+                    },
+                    "importance_score": 0.036
+                },
+                {
+                    "body1": "mars",
+                    "body2": "mercury",
+                    "aspect_name": "trine",
+                    "family": "3rd-harmonic",
+                    "vibe": "harmony",
+                    "ideal_angle_deg": 120.0,
+                    "angle_measured_deg": 115.634,
+                    "orb_deg": 4.366,
+                    "phase": "applying",
+                    "out_of_sign": false,
+                    "positions": {
+                        "mars": {
+                            "lon_deg": 159.1,
+                            "sign": "Virgo",
+                            "speed_deg_per_day": 0.136
+                        },
+                        "mercury": {
+                            "lon_deg": 274.73,
+                            "sign": "Capricorn",
+                            "speed_deg_per_day": 1.59
+                        }
+                    },
+                    "importance_score": 0.279
+                },
+                {
+                    "body1": "mars",
+                    "body2": "moon",
+                    "aspect_name": "conjunction",
+                    "family": "1st-harmonic",
+                    "vibe": "neutral",
+                    "ideal_angle_deg": 0.0,
+                    "angle_measured_deg": 6.422,
+                    "orb_deg": 6.422,
+                    "phase": "separating",
+                    "out_of_sign": false,
+                    "positions": {
+                        "mars": {
+                            "lon_deg": 159.1,
+                            "sign": "Virgo",
+                            "speed_deg_per_day": 0.136
+                        },
+                        "moon": {
+                            "lon_deg": 165.52,
+                            "sign": "Virgo",
+                            "speed_deg_per_day": 10.315
+                        }
+                    },
+                    "importance_score": 0.227
+                },
+                {
+                    "body1": "mars",
+                    "body2": "saturn",
+                    "aspect_name": "quincunx",
+                    "family": "12th-harmonic",
+                    "vibe": "neutral",
+                    "ideal_angle_deg": 150.0,
+                    "angle_measured_deg": 151.255,
+                    "orb_deg": 1.255,
+                    "phase": "separating",
+                    "out_of_sign": true,
+                    "positions": {
+                        "mars": {
+                            "lon_deg": 159.1,
+                            "sign": "Virgo",
+                            "speed_deg_per_day": 0.136
+                        },
+                        "saturn": {
+                            "lon_deg": 7.85,
+                            "sign": "Aries",
+                            "speed_deg_per_day": 0.034
+                        }
+                    },
+                    "importance_score": 0.611
+                },
+                {
+                    "body1": "mars",
+                    "body2": "sun",
+                    "aspect_name": "trine",
+                    "family": "3rd-harmonic",
+                    "vibe": "harmony",
+                    "ideal_angle_deg": 120.0,
+                    "angle_measured_deg": 117.782,
+                    "orb_deg": 2.218,
+                    "phase": "applying",
+                    "out_of_sign": false,
+                    "positions": {
+                        "mars": {
+                            "lon_deg": 159.1,
+                            "sign": "Virgo",
+                            "speed_deg_per_day": 0.136
+                        },
+                        "sun": {
+                            "lon_deg": 276.88,
+                            "sign": "Capricorn",
+                            "speed_deg_per_day": 1.019
+                        }
+                    },
+                    "importance_score": 0.725
+                },
+                {
+                    "body1": "mars",
+                    "body2": "venus",
+                    "aspect_name": "quintile",
+                    "family": "5th-harmonic",
+                    "vibe": "harmony",
+                    "ideal_angle_deg": 72.0,
+                    "angle_measured_deg": 71.047,
+                    "orb_deg": 0.953,
+                    "phase": "applying",
+                    "out_of_sign": true,
+                    "positions": {
+                        "mars": {
+                            "lon_deg": 159.1,
+                            "sign": "Virgo",
+                            "speed_deg_per_day": 0.136
+                        },
+                        "venus": {
+                            "lon_deg": 230.15,
+                            "sign": "Scorpio",
+                            "speed_deg_per_day": 0.968
+                        }
+                    },
+                    "importance_score": 0.537
+                },
+                {
+                    "body1": "mercury",
+                    "body2": "neptune",
+                    "aspect_name": "square",
+                    "family": "4th-harmonic",
+                    "vibe": "tension",
+                    "ideal_angle_deg": 90.0,
+                    "angle_measured_deg": 86.573,
+                    "orb_deg": 3.427,
+                    "phase": "separating",
+                    "out_of_sign": false,
+                    "positions": {
+                        "mercury": {
+                            "lon_deg": 274.73,
+                            "sign": "Capricorn",
+                            "speed_deg_per_day": 1.59
+                        },
+                        "neptune": {
+                            "lon_deg": 1.31,
+                            "sign": "Aries",
+                            "speed_deg_per_day": 0.01
+                        }
+                    },
+                    "importance_score": 0.418
+                },
+                {
+                    "body1": "mercury",
+                    "body2": "saturn",
+                    "aspect_name": "square",
+                    "family": "4th-harmonic",
+                    "vibe": "tension",
+                    "ideal_angle_deg": 90.0,
+                    "angle_measured_deg": 93.112,
+                    "orb_deg": 3.112,
+                    "phase": "applying",
+                    "out_of_sign": false,
+                    "positions": {
+                        "mercury": {
+                            "lon_deg": 274.73,
+                            "sign": "Capricorn",
+                            "speed_deg_per_day": 1.59
+                        },
+                        "saturn": {
+                            "lon_deg": 7.85,
+                            "sign": "Aries",
+                            "speed_deg_per_day": 0.034
+                        }
+                    },
+                    "importance_score": 0.493
+                },
+                {
+                    "body1": "mercury",
+                    "body2": "sun",
+                    "aspect_name": "conjunction",
+                    "family": "1st-harmonic",
+                    "vibe": "neutral",
+                    "ideal_angle_deg": 0.0,
+                    "angle_measured_deg": 2.149,
+                    "orb_deg": 2.149,
+                    "phase": "applying",
+                    "out_of_sign": false,
+                    "positions": {
+                        "mercury": {
+                            "lon_deg": 274.73,
+                            "sign": "Capricorn",
+                            "speed_deg_per_day": 1.59
+                        },
+                        "sun": {
+                            "lon_deg": 276.88,
+                            "sign": "Capricorn",
+                            "speed_deg_per_day": 1.019
+                        }
+                    },
+                    "importance_score": 0.823
+                },
+                {
+                    "body1": "mercury",
+                    "body2": "uranus",
+                    "aspect_name": "quincunx",
+                    "family": "12th-harmonic",
+                    "vibe": "neutral",
+                    "ideal_angle_deg": 150.0,
+                    "angle_measured_deg": 147.282,
+                    "orb_deg": 2.718,
+                    "phase": "separating",
+                    "out_of_sign": true,
+                    "positions": {
+                        "mercury": {
+                            "lon_deg": 274.73,
+                            "sign": "Capricorn",
+                            "speed_deg_per_day": 1.59
+                        },
+                        "uranus": {
+                            "lon_deg": 62.02,
+                            "sign": "Gemini",
+                            "speed_deg_per_day": -0.032
+                        }
+                    },
+                    "importance_score": 0.092
+                },
+                {
+                    "body1": "mercury",
+                    "body2": "venus",
+                    "aspect_name": "semi-square",
+                    "family": "8th-harmonic",
+                    "vibe": "tension",
+                    "ideal_angle_deg": 45.0,
+                    "angle_measured_deg": 44.587,
+                    "orb_deg": 0.413,
+                    "phase": "separating",
+                    "out_of_sign": true,
+                    "positions": {
+                        "mercury": {
+                            "lon_deg": 274.73,
+                            "sign": "Capricorn",
+                            "speed_deg_per_day": 1.59
+                        },
+                        "venus": {
+                            "lon_deg": 230.15,
+                            "sign": "Scorpio",
+                            "speed_deg_per_day": 0.968
+                        }
+                    },
+                    "importance_score": 0.793
+                },
+                {
+                    "body1": "neptune",
+                    "body2": "saturn",
+                    "aspect_name": "conjunction",
+                    "family": "1st-harmonic",
+                    "vibe": "neutral",
+                    "ideal_angle_deg": 0.0,
+                    "angle_measured_deg": 6.539,
+                    "orb_deg": 6.539,
+                    "phase": "separating",
+                    "out_of_sign": false,
+                    "positions": {
+                        "neptune": {
+                            "lon_deg": 1.31,
+                            "sign": "Aries",
+                            "speed_deg_per_day": 0.01
+                        },
+                        "saturn": {
+                            "lon_deg": 7.85,
+                            "sign": "Aries",
+                            "speed_deg_per_day": 0.034
+                        }
+                    },
+                    "importance_score": 0.183
+                },
+                {
+                    "body1": "neptune",
+                    "body2": "sun",
+                    "aspect_name": "square",
+                    "family": "4th-harmonic",
+                    "vibe": "tension",
+                    "ideal_angle_deg": 90.0,
+                    "angle_measured_deg": 84.425,
+                    "orb_deg": 5.575,
+                    "phase": "separating",
+                    "out_of_sign": false,
+                    "positions": {
+                        "neptune": {
+                            "lon_deg": 1.31,
+                            "sign": "Aries",
+                            "speed_deg_per_day": 0.01
+                        },
+                        "sun": {
+                            "lon_deg": 276.88,
+                            "sign": "Capricorn",
+                            "speed_deg_per_day": 1.019
+                        }
+                    },
+                    "importance_score": 0.078
+                },
+                {
+                    "body1": "neptune",
+                    "body2": "uranus",
+                    "aspect_name": "sextile",
+                    "family": "6th-harmonic",
+                    "vibe": "harmony",
+                    "ideal_angle_deg": 60.0,
+                    "angle_measured_deg": 60.709,
+                    "orb_deg": 0.709,
+                    "phase": "applying",
+                    "out_of_sign": false,
+                    "positions": {
+                        "neptune": {
+                            "lon_deg": 1.31,
+                            "sign": "Aries",
+                            "speed_deg_per_day": 0.01
+                        },
+                        "uranus": {
+                            "lon_deg": 62.02,
+                            "sign": "Gemini",
+                            "speed_deg_per_day": -0.032
+                        }
+                    },
+                    "importance_score": 0.782
+                },
+                {
+                    "body1": "saturn",
+                    "body2": "sun",
+                    "aspect_name": "square",
+                    "family": "4th-harmonic",
+                    "vibe": "tension",
+                    "ideal_angle_deg": 90.0,
+                    "angle_measured_deg": 90.963,
+                    "orb_deg": 0.963,
+                    "phase": "applying",
+                    "out_of_sign": false,
+                    "positions": {
+                        "saturn": {
+                            "lon_deg": 7.85,
+                            "sign": "Aries",
+                            "speed_deg_per_day": 0.034
+                        },
+                        "sun": {
+                            "lon_deg": 276.88,
+                            "sign": "Capricorn",
+                            "speed_deg_per_day": 1.019
+                        }
+                    },
+                    "importance_score": 0.965
+                },
+                {
+                    "body1": "sun",
+                    "body2": "venus",
+                    "aspect_name": "semi-square",
+                    "family": "8th-harmonic",
+                    "vibe": "tension",
+                    "ideal_angle_deg": 45.0,
+                    "angle_measured_deg": 46.735,
+                    "orb_deg": 1.735,
+                    "phase": "separating",
+                    "out_of_sign": true,
+                    "positions": {
+                        "sun": {
+                            "lon_deg": 276.88,
+                            "sign": "Capricorn",
+                            "speed_deg_per_day": 1.019
+                        },
+                        "venus": {
+                            "lon_deg": 230.15,
+                            "sign": "Scorpio",
+                            "speed_deg_per_day": 0.968
+                        }
+                    },
+                    "importance_score": 0.149
                 }
             ],
             "patterns": []
